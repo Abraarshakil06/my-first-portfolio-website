@@ -141,3 +141,84 @@ background-color: aqua;
     text-align: left;
     padding: 30px;
 }
+
+/* what i do section start */
+
+/* amazing work starts */
+.my-amazing-parent{
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+.gallery{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    grid-auto-rows: 250px;
+    grid-template-areas: 
+    "one two three"
+    "four two six"
+    "four five six"
+    
+    ;
+}
+.gallery img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.box-1{
+    grid-area: one;
+}
+.box-2{
+    grid-area: two;
+}
+.box-3{
+    grid-area: three;
+}
+.box-4{
+    grid-area: four;
+}
+.box-5{
+    grid-area: five;
+}
+.box-6{
+    grid-area: six;
+}
+
+/* amazing area end */
+
+/* Footer area start */
+
+footer{
+    background-color: #FFF8F3;
+    align-items: center;
+    text-align: center;
+    /* max-width: 1280px; */
+    margin-top: 280px;
+    margin-left: 230px;
+    margin-right: 230px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    padding: auto;
+    /* align-items: center; */
+}
+
+footer form input{
+    background-color: white;
+    border: none;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.footer-icon-parent span{
+    color: #FD6E0A;
+    font-size: 25px;
+}
